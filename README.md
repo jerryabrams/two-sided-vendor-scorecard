@@ -2,7 +2,9 @@
 
 An Excel workbook for governing a vendor relationship from signature to exit. It scores the vendor against what it promised, scores our own organization against what we promised the vendor, and breaks the contract down so every obligation has a named internal business owner.
 
-**[Download the workbook](Vendor_Scorecard_Template.xlsx)**
+**[Download the workbook](Vendor_Scorecard_Template.xlsx)** (Version 1.1)
+
+**New: step by step guide with screenshots.** [Read the SOP (PDF)](Jerry%20Abrams%20-%20Two%20Sided%20Vendor%20Scorecard%20SOP.pdf) or [download it in Word](Jerry%20Abrams%20-%20Two%20Sided%20Vendor%20Scorecard%20SOP.docx) to adapt it to your own process.
 
 > All names, numbers, contacts, and contract terms in this workbook are fictional sample data. No employer or client information is used.
 
@@ -16,7 +18,7 @@ Scoring both sides:
 * catches internal gaps before they turn into disputes
 * works like an ongoing internal audit of the relationship
 
-## What's inside (13 tabs)
+## What's inside (14 tabs)
 
 | Tab | What it does |
 |---|---|
@@ -33,21 +35,35 @@ Scoring both sides:
 | **Stakeholder Feedback** | Evidence of satisfaction from the internal teams who use the service |
 | **Key Dates** | Renewal, notice, price increase, and audit dates with "start action by" dates |
 | **Issues and Actions** | Every miss or dispute on either side, the corrective action, owner, due date, and days open |
+| **Lists** | The choices behind the drop downs: owner roles, units, weights, and the stakeholder score scale |
 
 ## How the scoring works
 
-* Each SLA has a **weight** that reflects how much it matters.
-* The weight sits right next to the **Met or Missed** result.
+* Each SLA has a **weight** that reflects how much it matters, picked from 5, 10, 15, 20, or 25.
+* A **Weight total** check at the top of each SLA tab turns green at exactly 100, so the score always reads as a true percent.
 * **Points earned** equals the weight when the SLA is met and zero when it is missed.
 * **Weighted score** = points earned divided by points possible.
 * Ratings: **Strong** at 95% or higher, **Watch** from 85% to 94.9%, **At Risk** below 85%. The thresholds can be changed on the summary tab.
 
+## Easy to fill in
+
+* Type only in the **yellow cells**. Everything else calculates itself.
+* Units, weights, owner roles, vendor contacts, statuses, and stakeholder scores are **drop downs**, so everyone enters them the same way.
+* Target and actual cells accept **numbers only**, with a short hint when you click them.
+* Add your own owner roles on the **Lists** tab and every owner drop down updates.
+
 ## How to use it
 
 1. Download the workbook and open it in Excel.
-2. Type only in the **yellow cells**. Everything else calculates itself.
+2. Add your owner roles on the Lists tab.
 3. Set the **As of date** on the Scorecard Summary tab. All days remaining and overdue checks count from it.
 4. Replace the sample data with your vendor's contract, SLAs, and contacts.
+5. Follow the [SOP](Jerry%20Abrams%20-%20Two%20Sided%20Vendor%20Scorecard%20SOP.pdf) for setup, the monthly update, quarterly business reviews, and renewal.
+
+## Version history
+
+* **1.1 (December 2026):** drop downs for units, weights, owner roles, vendor contacts, and stakeholder scores; a Lists tab; number only checks; a Weight total check; and a step by step SOP with screenshots.
+* **1.0 (November 2026):** first release.
 
 ## About me
 
